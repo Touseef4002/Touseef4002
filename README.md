@@ -2,7 +2,7 @@
 
 🎯 **About Me**
 - 💻 I'm a Full Stack Developer 
-- 🚀 Currently working on: URL Shortener with 
+- 🚀 Currently working on: ShortLink
 - 🌱 Learning: MERN Stack
 - ⚡ Fun fact: I like working out 💪
 
